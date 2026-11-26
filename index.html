@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заслуженный коллектив «Национальный академический концертный оркестр Беларуси имени М.Я.Финберга»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ БЛОК 1. ШАПКА ============ -->
+<header class="hdr" id="header">
+  <div class="topbar">
+    <div class="wrap topbar__in">
+      <!-- 1. Флаг, герб, Год белорусской женщины -->
+      <div class="gov">
+        <img src="img/flag.jpg" alt="Флаг Республики Беларусь">
+        <img src="img/gerb.png" alt="Герб Республики Беларусь">
+        <img src="img/god-zhenscheny.png" alt="Год белорусской женщины">
+      </div>
+
+      <div class="tools">
+        <!-- 2. Версия для слабовидящих (подключается плагин заказчика) -->
+        <button type="button" class="a11y bvi-open" data-a11y>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+          <span>Версия для слабовидящих</span>
+        </button>
+
+        <!-- 3. Язык (дропдаун, функционал берётся с сайта заказчика) -->
+        <div class="lang" data-lang>
+          <button type="button" class="lang__btn" aria-expanded="false" aria-haspopup="true">RU<svg class="chev" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+          <ul class="lang__list">
+            <li><a href="https://orchestra.by" aria-current="true">RU</a></li>
+            <li><a href="https://orchestra.by/blr/">BY</a></li>
+          </ul>
+        </div>
+
+        <!-- 4. Соцсети -->
+        <div class="soc" data-soc="5"></div>
+
+        <!-- 5. Кнопка «Связаться» -->
+        <a class="btn" href="https://orchestra.by/kontakty/">Связаться</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mainbar">
+    <div class="wrap mainbar__in">
+      <!-- 6. Логотип + текст справа -->
+      <a class="brand" href="https://orchestra.by/">
+        <img src="img/logo.svg" width="76" height="60" alt="Оркестр Беларуси">
+        <div class="brand__txt">
+          <span>Заслуженный коллектив</span>
+          <span>«Национальный академический</span>
+          <span>концертный оркестр Беларуси</span>
+          <span>имени М.Я.Финберга»</span>
+        </div>
+      </a>
+      <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span class="burger__label">Меню</span><span class="burger__box"><span class="burger__lines"></span></span></button>
+      <!-- 7. Меню -->
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <ul class="menu" data-menu></ul>
+        <!-- Только мобильная версия (до 767px): инструменты из верхней панели спрятаны в бургер-меню -->
+        <div class="nav__tools">
+          <div class="nav__row">
+            <button type="button" class="a11y bvi-open" data-a11y>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+              <span>Версия для слабовидящих</span>
+            </button>
+            <div class="lang" data-lang>
+              <button type="button" class="lang__btn" aria-expanded="false" aria-haspopup="true">RU<svg class="chev" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+              <ul class="lang__list">
+                <li><a href="https://orchestra.by" aria-current="true">RU</a></li>
+                <li><a href="https://orchestra.by/blr/">BY</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="soc" data-soc="5"></div>
+          <a class="btn" href="https://orchestra.by/kontakty/">Связаться</a>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="main-demo"></main>
+
+<!-- ============ БЛОК 2. ПОДВАЛ ============ -->
+<footer class="ftr">
+  <div class="wrap ftr__grid">
+    <!-- 1–2. Логотип, название, свидетельство -->
+    <div class="ftr__logo">
+      <img src="img/logo.svg" width="110" height="87" alt="Оркестр Беларуси">
+      <p class="ftr__name">Государственное учреждение<br>«Заслуженный коллектив <span class="nw">Республики Беларусь</span> Национальный академический оркестр симфонической и эстрадной музыки <span class="nw">Республики Беларусь</span> <span class="nw">имени М.Я.Финберга»</span></p>
+      <p class="ftr__reg">Свидетельство о Государственной регистрации №100618612 от 2 сентября 2022 г. выдано Минским городским исполнительным комитетом</p>
+    </div>
+
+    <!-- 3. Меню -->
+    <div>
+      <h3>Меню</h3>
+      <ul class="fmenu" data-menu></ul>
+    </div>
+
+    <!-- 4–7. Контакты -->
+    <div>
+      <div class="fcard"><h3>Наш адрес</h3><p>220005, г. Минск, пр. Независимости, 37, помещение 4Н</p></div>
+      <div class="fcard"><h3>E-mail</h3><p><a href="mailto:mail@orchestra.by">mail@orchestra.by</a></p></div>
+      <div class="fcard"><h3>Телефон/факс</h3><p><a href="tel:+375173547440">+375 (17) 354 74 40</a><br>в рабочие дни с 8:40 до 16:00</p></div>
+      <div class="fcard"><h3>Мы в социальных сетях</h3><div class="soc" data-soc="5"></div></div>
+    </div>
+
+    <!-- 8–12. Порталы, версия для слабовидящих, язык -->
+    <div>
+      <div class="partners">
+        <a class="partner" href="https://president.gov.by/ru" target="_blank" rel="noopener">
+          <img class="img-footer" src="img/gerb.png" alt="Герб Республики Беларусь">
+          <span>Официальный интернет-портал Президента <span class="nw">Республики Беларусь</span></span></a>
+        <a class="partner" href="https://www.kultura.by/ru/" target="_blank" rel="noopener">
+          <img class="img-footer" src="img/min-kult-rb.png" alt="Министерство культуры Республики Беларусь">
+          <span>Министерство культуры <span class="nw">Республики Беларусь</span></span></a>
+        <a class="partner" href="https://www.качество-услуг.бел/" target="_blank" rel="noopener">
+          <img class="img-footer" src="img/kachestvo-uslug.png" alt="Портал рейтинговой оценки">
+          Портал рейтинговой оценки</a>
+      </div>
+      <div class="ftr__tools">
+        <button type="button" class="a11y bvi-open" data-a11y>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+          <span>Версия для слабовидящих</span>
+        </button>
+        <div class="lang lang--up" data-lang>
+          <button type="button" class="lang__btn" aria-expanded="false" aria-haspopup="true">RU<svg class="chev" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg><span style="font-weight:400">Выбор языковой версии</span></button>
+          <ul class="lang__list">
+            <li><a href="https://orchestra.by" aria-current="true">RU</a></li>
+            <li><a href="https://orchestra.by/blr/">BY</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 13–14 -->
+  <div class="ftr__bottom">
+    <div class="wrap">
+      <span>© 2022</span>
+      <a href="https://vtop3.by/" target="_blank" rel="noopener">Разработка сайтов ВТОП3</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
